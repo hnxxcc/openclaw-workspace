@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-03-04 13:20:04",
+  "stocks": [
+    {
+      "name": "信维通信",
+      "code": "300136",
+      "price": 69.28,
+      "change_pct": 1.14,
+      "stage": "Distribution (派发期)",
+      "score": 50,
+      "action": "观望",
+      "rsi": 24.475347661188408
+    },
+    {
+      "name": "烽火通信",
+      "code": "600498",
+      "price": 57.44,
+      "change_pct": 2.33,
+      "stage": "Distribution (派发期)",
+      "score": 30,
+      "action": "卖出/观望",
+      "rsi": 73.16923076923077
+    },
+    {
+      "name": "华工科技",
+      "code": "000988",
+      "price": 102.21,
+      "change_pct": 6.66,
+      "stage": "Consolidation (整理期)",
+      "score": 45,
+      "action": "卖出/观望",
+      "rsi": 79.940268790443
+    },
+    {
+      "name": "中国中免",
+      "code": "601888",
+      "price": 76.21,
+      "change_pct": 0.63,
+      "stage": "Distribution (派发期)",
+      "score": 50,
+      "action": "观望",
+      "rsi": 26.359447004608313
+    }
+  ]
+}

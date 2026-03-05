@@ -1,0 +1,54 @@
+{
+  "信维通信": {
+    "code": "300136",
+    "price": 69.0,
+    "change": 0.5,
+    "changePercent": "N/A",
+    "volume": 637012.0,
+    "amount": 44.3579,
+    "high": 71.0,
+    "low": 68.37,
+    "open": 68.5,
+    "preClose": "N/A",
+    "source": "tencent"
+  },
+  "烽火通信": {
+    "code": "600498",
+    "price": 58.44,
+    "change": 2.309999999999995,
+    "changePercent": "N/A",
+    "volume": 1590230.0,
+    "amount": 90.8067,
+    "high": 58.93,
+    "low": 54.0,
+    "open": 54.0,
+    "preClose": "N/A",
+    "source": "tencent"
+  },
+  "华工科技": {
+    "code": "000988",
+    "price": 101.55,
+    "change": 5.719999999999999,
+    "changePercent": "N/A",
+    "volume": 1173658.0,
+    "amount": 117.7459,
+    "high": 103.48,
+    "low": 93.85,
+    "open": 93.85,
+    "preClose": "N/A",
+    "source": "tencent"
+  },
+  "中国中免": {
+    "code": "601888",
+    "price": 76.76,
+    "change": 1.0300000000000011,
+    "changePercent": "N/A",
+    "volume": 326550.0,
+    "amount": 24.8479,
+    "high": 76.98,
+    "low": 75.02,
+    "open": 75.06,
+    "preClose": "N/A",
+    "source": "tencent"
+  }
+}

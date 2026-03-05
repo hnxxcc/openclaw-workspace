@@ -1,0 +1,46 @@
+{
+  "feeds": [
+    {
+      "name": "新浪财经 - 滚动新闻",
+      "url": "http://finance.sina.com.cn/rss/rollnews.xml",
+      "category": "综合财经",
+      "enabled": true
+    },
+    {
+      "name": "东方财富 - 个股新闻",
+      "url": "http://rss.eastmoney.com/news/gsgg.xml",
+      "category": "个股公告",
+      "enabled": true
+    },
+    {
+      "name": "东方财富 - 研报中心",
+      "url": "http://rss.eastmoney.com/news/yanbao.xml",
+      "category": "研究报告",
+      "enabled": true
+    },
+    {
+      "name": "华尔街见闻 - 快讯",
+      "url": "https://wallstreetcn.com/rss/livenews",
+      "category": "市场快讯",
+      "enabled": true
+    },
+    {
+      "name": "财新网 - 财经",
+      "url": "http://rss.caixin.com/m/cache/caixin_rss.xml",
+      "category": "财经新闻",
+      "enabled": true
+    },
+    {
+      "name": "证券时报",
+      "url": "http://rss.stcn.com/",
+      "category": "证券新闻",
+      "enabled": true
+    }
+  ],
+  "settings": {
+    "checkIntervalMinutes": 60,
+    "maxItemsPerFeed": 10,
+    "notifyVia": "feishu",
+    "cacheDir": "rss-cache"
+  }
+}

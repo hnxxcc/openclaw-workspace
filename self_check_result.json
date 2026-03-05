@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-03-04 11:18:46",
+  "test_stocks": [
+    "300136",
+    "600498",
+    "002471"
+  ],
+  "results": [
+    {
+      "code": "300136",
+      "source": "tencent",
+      "price": 69.51,
+      "change_pct": 1.47,
+      "status": "OK"
+    },
+    {
+      "code": "600498",
+      "source": "tencent",
+      "status": "FAIL",
+      "reason": "http error"
+    },
+    {
+      "code": "002471",
+      "source": "tencent",
+      "price": 8.2,
+      "change_pct": 1.99,
+      "status": "OK"
+    }
+  ],
+  "success_count": 2,
+  "fail_count": 1
+}

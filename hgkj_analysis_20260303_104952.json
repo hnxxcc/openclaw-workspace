@@ -1,0 +1,31 @@
+{
+  "code": "000988",
+  "name": "华工科技",
+  "price": 99.8,
+  "change_pct": 5.09,
+  "stage": "Consolidation (整理期)",
+  "score": 45,
+  "action": "卖出/观望",
+  "signals": [
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 7,
+      "date": "2025-12-08",
+      "price": 79.58,
+      "change_pct": 5.965379494007996,
+      "volume_ratio": 5.349730021721656,
+      "confidence": "高"
+    },
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 59,
+      "date": "2026-03-02",
+      "price": 94.97,
+      "change_pct": 5.698386199220929,
+      "volume_ratio": 1.7651645195118706,
+      "confidence": "高"
+    }
+  ]
+}

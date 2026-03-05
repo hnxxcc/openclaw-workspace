@@ -1,0 +1,58 @@
+{
+  "volume_trend": {
+    "trend": "放量趋势",
+    "strength": "强",
+    "current_volume": 172986.3835980086,
+    "ma5_volume": 155932.5504575991,
+    "ma10_volume": 149414.80431729156,
+    "ma20_volume": 124910.92475128968,
+    "ma60_volume": 106703.9108852297,
+    "volume_ratio": 1.3848779355564138
+  },
+  "price_trend": {
+    "trend": "强势上涨",
+    "current_price": 79.64643044100019,
+    "ma5": 79.35187670004439,
+    "ma10": 78.8670029665911,
+    "ma20": 77.28956481194079,
+    "ma60": 76.82332212482824,
+    "change_5d": 1.9762156496625776,
+    "change_20d": 5.65159085255268
+  },
+  "divergence": {
+    "divergence": "无明显背离",
+    "signal": "中性",
+    "price_change": 1.2372048021586535,
+    "volume_change": 9.12229576095967,
+    "avg_price_recent": 79.35187670004439,
+    "avg_price_prev": 78.3821292331378,
+    "avg_vol_recent": 155932.5504575991,
+    "avg_vol_prev": 142897.05817698402
+  },
+  "up_down_volume": {
+    "pattern": "量价均衡",
+    "signal": "中性",
+    "up_days_count": 12,
+    "down_days_count": 8,
+    "avg_vol_up": 117896.41569921731,
+    "avg_vol_down": 135432.68832939825,
+    "total_vol_up": 1414756.9883906078,
+    "total_vol_down": 1083461.506635186,
+    "volume_ratio": 0.8705166910108927
+  },
+  "main_force": {
+    "behavior": "主力观望",
+    "confidence": "低",
+    "evidence": {
+      "huge_volume_up": 0,
+      "huge_volume_down": 0,
+      "low_volume_down": 0
+    }
+  },
+  "overall": {
+    "judgment": "看涨",
+    "strength": "中",
+    "bullish_signals": 3,
+    "bearish_signals": 0
+  }
+}

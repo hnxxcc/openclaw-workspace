@@ -1,0 +1,119 @@
+{
+  "code": "300136",
+  "name": "信维通信",
+  "timestamp": "2026-03-04 11:47:27",
+  "stage": "Markup (拉升期)",
+  "signals": [
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 11,
+      "date": "2025-12-15",
+      "price": 37.95,
+      "change_pct": 5.387392391002513,
+      "volume_ratio": 3.5037179156735685,
+      "confidence": "高"
+    },
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 18,
+      "date": "2025-12-24",
+      "price": 44.73,
+      "change_pct": 18.962765957446795,
+      "volume_ratio": 2.930390236421742,
+      "confidence": "高"
+    },
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 19,
+      "date": "2025-12-25",
+      "price": 50.7,
+      "change_pct": 12.817089452603483,
+      "volume_ratio": 2.6793390212217036,
+      "confidence": "高"
+    },
+    {
+      "type": "UT",
+      "name": "Upthrust (上冲回落)",
+      "index": 22,
+      "date": "2025-12-30",
+      "price": 53.0,
+      "high": 56.53,
+      "confidence": "中"
+    },
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 23,
+      "date": "2025-12-31",
+      "price": 62.0,
+      "change_pct": 11.913357400722024,
+      "volume_ratio": 2.1900789374061644,
+      "confidence": "高"
+    },
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 24,
+      "date": "2026-01-05",
+      "price": 65.61,
+      "change_pct": 5.822580645161289,
+      "volume_ratio": 2.0754309058375444,
+      "confidence": "高"
+    },
+    {
+      "type": "SOS",
+      "name": "Sign of Strength (强势信号)",
+      "index": 29,
+      "date": "2026-01-12",
+      "price": 83.11,
+      "change_pct": 5.751367858506166,
+      "volume_ratio": 1.5472207166937582,
+      "confidence": "高"
+    },
+    {
+      "type": "LPS",
+      "name": "Last Point of Support (最后支撑)",
+      "index": 41,
+      "date": "2026-01-28",
+      "price": 82.15,
+      "sos_index": 29,
+      "confidence": "中"
+    },
+    {
+      "type": "LPS",
+      "name": "Last Point of Support (最后支撑)",
+      "index": 42,
+      "date": "2026-01-29",
+      "price": 81.08,
+      "sos_index": 29,
+      "confidence": "中"
+    },
+    {
+      "type": "LPS",
+      "name": "Last Point of Support (最后支撑)",
+      "index": 43,
+      "date": "2026-01-30",
+      "price": 80.03,
+      "sos_index": 29,
+      "confidence": "中"
+    },
+    {
+      "type": "LPS",
+      "name": "Last Point of Support (最后支撑)",
+      "index": 44,
+      "date": "2026-02-02",
+      "price": 79.09,
+      "sos_index": 29,
+      "confidence": "中"
+    }
+  ],
+  "latest_price": 68.5,
+  "kline_summary": {
+    "high_20d": 89.5,
+    "low_20d": 68.1,
+    "change_20d": "117.18%"
+  }
+}

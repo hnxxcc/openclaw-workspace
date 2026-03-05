@@ -1,0 +1,301 @@
+{
+  "sector": {
+    "sector": "光通信",
+    "timestamp": "2026-03-03 01:16:12",
+    "total_stocks": 5,
+    "up_stocks": 4,
+    "down_stocks": 1,
+    "up_ratio": 80.0,
+    "avg_change": 3.002,
+    "total_volume": 3876301.0,
+    "heat_score": 83.880301,
+    "heat_level": "Hot",
+    "leader": {
+      "code": "600498",
+      "name": "烽火通信",
+      "price": 56.71,
+      "change_pct": 10.01,
+      "volume": 354541.0
+    },
+    "stocks": [
+      {
+        "code": "600498",
+        "name": "烽火通信",
+        "price": 56.71,
+        "change_pct": 10.01,
+        "volume": 354541.0
+      },
+      {
+        "code": "000988",
+        "name": "华工科技",
+        "price": 94.97,
+        "change_pct": 5.69,
+        "volume": 901590.0
+      },
+      {
+        "code": "300136",
+        "name": "信维通信",
+        "price": 78.43,
+        "change_pct": 2.4,
+        "volume": 1127578.0
+      },
+      {
+        "code": "002281",
+        "name": "光迅科技",
+        "price": 77.02,
+        "change_pct": 1.45,
+        "volume": 571621.0
+      },
+      {
+        "code": "300442",
+        "name": "润泽科技",
+        "price": 98.7,
+        "change_pct": -4.54,
+        "volume": 920971.0
+      }
+    ]
+  },
+  "comparison": {
+    "timestamp": "2026-03-03 01:16:12",
+    "sectors": [
+      {
+        "sector": "光通信",
+        "timestamp": "2026-03-03 01:16:12",
+        "total_stocks": 5,
+        "up_stocks": 4,
+        "down_stocks": 1,
+        "up_ratio": 80.0,
+        "avg_change": 3.002,
+        "total_volume": 3876301.0,
+        "heat_score": 83.880301,
+        "heat_level": "Hot",
+        "leader": {
+          "code": "600498",
+          "name": "烽火通信",
+          "price": 56.71,
+          "change_pct": 10.01,
+          "volume": 354541.0
+        },
+        "stocks": [
+          {
+            "code": "600498",
+            "name": "烽火通信",
+            "price": 56.71,
+            "change_pct": 10.01,
+            "volume": 354541.0
+          },
+          {
+            "code": "000988",
+            "name": "华工科技",
+            "price": 94.97,
+            "change_pct": 5.69,
+            "volume": 901590.0
+          },
+          {
+            "code": "300136",
+            "name": "信维通信",
+            "price": 78.43,
+            "change_pct": 2.4,
+            "volume": 1127578.0
+          },
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "price": 77.02,
+            "change_pct": 1.45,
+            "volume": 571621.0
+          },
+          {
+            "code": "300442",
+            "name": "润泽科技",
+            "price": 98.7,
+            "change_pct": -4.54,
+            "volume": 920971.0
+          }
+        ]
+      },
+      {
+        "sector": "航天军工",
+        "timestamp": "2026-03-03 01:16:12",
+        "total_stocks": 3,
+        "up_stocks": 2,
+        "down_stocks": 1,
+        "up_ratio": 66.66666666666666,
+        "avg_change": 3.5766666666666667,
+        "total_volume": 1570318.0,
+        "heat_score": 78.72365133333334,
+        "heat_level": "Hot",
+        "leader": {
+          "code": "003009",
+          "name": "中天火箭",
+          "price": 75.13,
+          "change_pct": 10.0,
+          "volume": 143305.0
+        },
+        "stocks": [
+          {
+            "code": "003009",
+            "name": "中天火箭",
+            "price": 75.13,
+            "change_pct": 10.0,
+            "volume": 143305.0
+          },
+          {
+            "code": "000768",
+            "name": "中航西飞",
+            "price": 31.27,
+            "change_pct": 1.43,
+            "volume": 814668.0
+          },
+          {
+            "code": "600765",
+            "name": "中航重机",
+            "price": 21.38,
+            "change_pct": -0.7,
+            "volume": 612345.0
+          }
+        ]
+      },
+      {
+        "sector": "IDC/云计算",
+        "timestamp": "2026-03-03 01:16:12",
+        "total_stocks": 3,
+        "up_stocks": 1,
+        "down_stocks": 2,
+        "up_ratio": 33.33333333333333,
+        "avg_change": -2.92,
+        "total_volume": 2782234.0,
+        "heat_score": 56.942234,
+        "heat_level": "Normal",
+        "leader": {
+          "code": "002281",
+          "name": "光迅科技",
+          "price": 77.02,
+          "change_pct": 1.45,
+          "volume": 571621.0
+        },
+        "stocks": [
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "price": 77.02,
+            "change_pct": 1.45,
+            "volume": 571621.0
+          },
+          {
+            "code": "300442",
+            "name": "润泽科技",
+            "price": 98.7,
+            "change_pct": -4.54,
+            "volume": 920971.0
+          },
+          {
+            "code": "300383",
+            "name": "光环新网",
+            "price": 16.46,
+            "change_pct": -5.67,
+            "volume": 1289642.0
+          }
+        ]
+      }
+    ],
+    "hottest": {
+      "sector": "光通信",
+      "timestamp": "2026-03-03 01:16:12",
+      "total_stocks": 5,
+      "up_stocks": 4,
+      "down_stocks": 1,
+      "up_ratio": 80.0,
+      "avg_change": 3.002,
+      "total_volume": 3876301.0,
+      "heat_score": 83.880301,
+      "heat_level": "Hot",
+      "leader": {
+        "code": "600498",
+        "name": "烽火通信",
+        "price": 56.71,
+        "change_pct": 10.01,
+        "volume": 354541.0
+      },
+      "stocks": [
+        {
+          "code": "600498",
+          "name": "烽火通信",
+          "price": 56.71,
+          "change_pct": 10.01,
+          "volume": 354541.0
+        },
+        {
+          "code": "000988",
+          "name": "华工科技",
+          "price": 94.97,
+          "change_pct": 5.69,
+          "volume": 901590.0
+        },
+        {
+          "code": "300136",
+          "name": "信维通信",
+          "price": 78.43,
+          "change_pct": 2.4,
+          "volume": 1127578.0
+        },
+        {
+          "code": "002281",
+          "name": "光迅科技",
+          "price": 77.02,
+          "change_pct": 1.45,
+          "volume": 571621.0
+        },
+        {
+          "code": "300442",
+          "name": "润泽科技",
+          "price": 98.7,
+          "change_pct": -4.54,
+          "volume": 920971.0
+        }
+      ]
+    },
+    "coldest": {
+      "sector": "IDC/云计算",
+      "timestamp": "2026-03-03 01:16:12",
+      "total_stocks": 3,
+      "up_stocks": 1,
+      "down_stocks": 2,
+      "up_ratio": 33.33333333333333,
+      "avg_change": -2.92,
+      "total_volume": 2782234.0,
+      "heat_score": 56.942234,
+      "heat_level": "Normal",
+      "leader": {
+        "code": "002281",
+        "name": "光迅科技",
+        "price": 77.02,
+        "change_pct": 1.45,
+        "volume": 571621.0
+      },
+      "stocks": [
+        {
+          "code": "002281",
+          "name": "光迅科技",
+          "price": 77.02,
+          "change_pct": 1.45,
+          "volume": 571621.0
+        },
+        {
+          "code": "300442",
+          "name": "润泽科技",
+          "price": 98.7,
+          "change_pct": -4.54,
+          "volume": 920971.0
+        },
+        {
+          "code": "300383",
+          "name": "光环新网",
+          "price": 16.46,
+          "change_pct": -5.67,
+          "volume": 1289642.0
+        }
+      ]
+    }
+  }
+}

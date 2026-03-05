@@ -1,0 +1,29 @@
+{
+  "code": "300136",
+  "name": "信维通信",
+  "price": 78.43,
+  "stage": "Consolidation (整理期)",
+  "signals": [],
+  "volume_price": {
+    "volume_status": "正常",
+    "volume_trend": "下跌放量 (警告)",
+    "recent_volume": 1168258.8583033502,
+    "avg_volume": 1150213.3051313574
+  },
+  "levels": {
+    "current": 78.43,
+    "resistance_1": 82.54143739183567,
+    "resistance_2": 86.66850926142746,
+    "support_1": 74.90965587763334,
+    "support_2": 71.16417308375168,
+    "recent_high": 82.54143739183567,
+    "recent_low": 74.90965587763334
+  },
+  "strategy": {
+    "action": "观望/等待",
+    "position": "20-40%",
+    "stop_loss": 71.16417308375168,
+    "target": 82.54143739183567,
+    "confidence": "低"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-03-03 10:03:01",
+  "stocks": [
+    {
+      "name": "信维通信",
+      "code": "300136",
+      "price": 73.05,
+      "change": -6.86,
+      "stage": "Unknown (未知)",
+      "tech": 40,
+      "vp": "看跌",
+      "score": 30,
+      "action": "卖出/观望",
+      "position": "0-20%",
+      "r1": 83.0,
+      "s1": 71.58,
+      "signals": 0
+    }
+  ]
+}

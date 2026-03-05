@@ -1,0 +1,44 @@
+{
+  "stock": {
+    "code": "300442",
+    "name": "润泽科技"
+  },
+  "price": {
+    "current": 98.7,
+    "change_pct": -4.54,
+    "half_year_high": 106.33,
+    "half_year_low": 45.11
+  },
+  "wyckoff": {
+    "stage": "Markup (拉升期)",
+    "signals": 14,
+    "signal_types": [
+      "LPS",
+      "SOS"
+    ]
+  },
+  "volume_price": {
+    "judgment": "看涨",
+    "strength": "中",
+    "bullish_signals": 4,
+    "bearish_signals": 0
+  },
+  "key_levels": {
+    "resistance_1": 106.33,
+    "resistance_2": 111.6465,
+    "support_1": 73.5,
+    "support_2": 69.825
+  },
+  "strategy": {
+    "action": "持有/逢低买入",
+    "position": "70-100%",
+    "stop_loss": 69.825,
+    "target": 111.6465
+  },
+  "score": {
+    "total": 10,
+    "rating": "强烈推荐"
+  },
+  "data_source": "新浪财经 API (真实数据)",
+  "timestamp": "2026-03-03 00:43:06"
+}

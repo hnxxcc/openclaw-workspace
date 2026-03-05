@@ -1,0 +1,51 @@
+{
+  "stock": {
+    "code": "600498",
+    "name": "烽火通信"
+  },
+  "price": {
+    "current": 56.71,
+    "change_pct": 10.01,
+    "half_year_high": 56.71,
+    "half_year_low": 22.2,
+    "half_year_change": 155.45045045045046
+  },
+  "technical": {
+    "trend": "强势上涨",
+    "momentum": "偏空",
+    "score": 35,
+    "recommendation": "卖出"
+  },
+  "wyckoff": {
+    "stage": "Consolidation (整理期)",
+    "signals": 9
+  },
+  "volume_price": {
+    "judgment": "看涨",
+    "strength": "中",
+    "bullish_signals": 3,
+    "bearish_signals": 0
+  },
+  "sector": {
+    "name": "光通信",
+    "heat": 83.880301,
+    "leader": "烽火通信"
+  },
+  "key_levels": {
+    "r1": 56.71,
+    "r2": 59.545500000000004,
+    "s1": 37.59,
+    "s2": 35.7105
+  },
+  "strategy": {
+    "action": "观望",
+    "position": "30-50%",
+    "stop": 35.7105,
+    "target": 62.38100000000001
+  },
+  "score": {
+    "total": 50,
+    "rating": "中性"
+  },
+  "timestamp": "2026-03-03 01:20:53"
+}

@@ -1,0 +1,61 @@
+{
+  "stage": "Consolidation (整理期)",
+  "total_signals": 5,
+  "recent_signals": [
+    {
+      "type": "UT",
+      "name": "Upthrust (上冲回落)",
+      "index": 44,
+      "date": "2026-02-15",
+      "price": 56.46639187001605,
+      "high": 58.07699979500264,
+      "confidence": "中"
+    },
+    {
+      "type": "UT",
+      "name": "Upthrust (上冲回落)",
+      "index": 46,
+      "date": "2026-02-17",
+      "price": 60.04385269797887,
+      "high": 61.27502120806272,
+      "confidence": "中"
+    },
+    {
+      "type": "UT",
+      "name": "Upthrust (上冲回落)",
+      "index": 49,
+      "date": "2026-02-20",
+      "price": 65.33308010883204,
+      "high": 66.8916338088983,
+      "confidence": "中"
+    },
+    {
+      "type": "UT",
+      "name": "Upthrust (上冲回落)",
+      "index": 50,
+      "date": "2026-02-21",
+      "price": 67.19393804431746,
+      "high": 68.62277168137643,
+      "confidence": "中"
+    },
+    {
+      "type": "UT",
+      "name": "Upthrust (上冲回落)",
+      "index": 51,
+      "date": "2026-02-22",
+      "price": 67.21680883494885,
+      "high": 68.94073637788456,
+      "confidence": "中"
+    }
+  ],
+  "signal_summary": {
+    "SC": 0,
+    "AR": 0,
+    "ST": 0,
+    "Spring": 0,
+    "SOS": 0,
+    "LPS": 0,
+    "UT": 5,
+    "UTAD": 0
+  }
+}

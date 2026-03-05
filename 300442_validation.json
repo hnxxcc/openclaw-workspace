@@ -1,0 +1,30 @@
+{
+  "code": "300442",
+  "name": "润泽科技",
+  "timestamp": "2026-03-03 00:51:51",
+  "tests": [
+    {
+      "source": "tencent",
+      "success": true,
+      "price": 98.7,
+      "is_benchmark": true
+    },
+    {
+      "source": "sina",
+      "success": true,
+      "price": 98.7,
+      "deviation": 0.0,
+      "accurate": true
+    },
+    {
+      "source": "netease",
+      "success": false,
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "source": "eastmoney",
+      "success": false,
+      "error": "Remote end closed connection without response"
+    }
+  ]
+}

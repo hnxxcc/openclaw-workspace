@@ -1,0 +1,44 @@
+{
+  "stock": {
+    "code": "300383",
+    "name": "光环新网"
+  },
+  "price": {
+    "current": 16.46,
+    "change_pct": -5.67,
+    "half_year_high": 18.86,
+    "half_year_low": 12.13
+  },
+  "wyckoff": {
+    "stage": "Markup (拉升期)",
+    "signals": 4,
+    "signal_types": [
+      "LPS",
+      "SOS"
+    ]
+  },
+  "volume_price": {
+    "judgment": "震荡",
+    "strength": "弱",
+    "bullish_signals": 0,
+    "bearish_signals": 1
+  },
+  "key_levels": {
+    "resistance_1": 18.86,
+    "resistance_2": 19.803,
+    "support_1": 14.28,
+    "support_2": 13.565999999999999
+  },
+  "strategy": {
+    "action": "持有/逢低买入",
+    "position": "70-100%",
+    "stop_loss": 13.565999999999999,
+    "target": 19.803
+  },
+  "score": {
+    "total": 8,
+    "rating": "强烈推荐"
+  },
+  "data_source": "新浪财经 + 腾讯财经 (已验证 100% 准确)",
+  "timestamp": "2026-03-03 00:55:30"
+}

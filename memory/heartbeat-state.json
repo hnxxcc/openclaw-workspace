@@ -1,0 +1,15 @@
+{
+  "last_review": "2026-03-02T22:02:18.800981",
+  "last_cleanup": "2026-03-03T15:52:00+08:00",
+  "review_count": 1,
+  "items_reviewed": 6,
+  "items_archived": 0,
+  "last_heartbeat": "2026-03-04T22:28:00+08:00",
+  "daily_file_created": "2026-03-04",
+  "market_closed": true,
+  "today_summary": "收盘：信维通信 +0.44% 50 分派发期，烽火通信 +3.55% 30 分派发期，华工科技 +5.60% 45 分整理期，中国中免 +1.29% 50 分派发期",
+  "cron_jobs": "4 个定时任务已设置 (9:25-15:15 每 15 分钟)",
+  "model_updated": "signal_detection.py v2 已优化 (LPSY 检测)",
+  "wyckoff_correction": "信维通信修正为派发期 (Distribution)",
+  "next_check": "明日 9:25 早盘监控"
+}

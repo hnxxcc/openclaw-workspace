@@ -1,0 +1,109 @@
+{
+  "stock_data_sources": {
+    "version": "1.0",
+    "updated": "2026-03-02",
+    "description": "股票数据源配置 - 多数据源 fallback",
+    
+    "primary_sources": [
+      {
+        "name": "东方财富",
+        "type": "eastmoney",
+        "priority": 1,
+        "url_template": "http://push2.eastmoney.com/api/qt/stock/get?secid={secid}&fields=f43,f44,f45,f46,f47,f48,f169,f170",
+        "method": "GET",
+        "timeout": 5,
+        "encoding": "utf-8",
+        "fields": {
+          "price": "f43/100",
+          "change": "f169/100",
+          "change_pct": "f170",
+          "open": "f46/100",
+          "high": "f44/100",
+          "low": "f45/100",
+          "volume": "f47",
+          "amount": "f48"
+        },
+        "status": "active",
+        "reliability": 0.95
+      },
+      {
+        "name": "腾讯财经",
+        "type": "tencent",
+        "priority": 2,
+        "url_template": "http://qt.gtimg.cn/q={symbol}",
+        "method": "GET",
+        "timeout": 5,
+        "encoding": "gbk",
+        "format": "text",
+        "delimiter": "~",
+        "status": "active",
+        "reliability": 0.90
+      },
+      {
+        "name": "新浪财经",
+        "type": "sina",
+        "priority": 3,
+        "url_template": "http://hq.sinajs.cn/list={symbol}",
+        "method": "GET",
+        "timeout": 5,
+        "encoding": "gbk",
+        "format": "text",
+        "status": "active",
+        "reliability": 0.85
+      }
+    ],
+    
+    "fallback_sources": [
+      {
+        "name": "网易财经",
+        "type": "netease",
+        "priority": 4,
+        "url_template": "http://money.163.com/stock/{symbol}/",
+        "requires_html_parse": true,
+        "status": "备用"
+      },
+      {
+        "name": "同花顺",
+        "type": "10jqka",
+        "priority": 5,
+        "url_template": "http://q.10jqka.com.cn/{symbol}/",
+        "requires_html_parse": true,
+        "status": "备用"
+      },
+      {
+        "name": "百度财经",
+        "type": "baidu",
+        "priority": 6,
+        "url_template": "https://finance.baidu.com/quote/{symbol}",
+        "requires_html_parse": true,
+        "status": "备用"
+      },
+      {
+        "name": "雪球",
+        "type": "xueqiu",
+        "priority": 7,
+        "url_template": "https://xueqiu.com/quote/{symbol}",
+        "requires_auth": true,
+        "status": "备用"
+      }
+    ],
+    
+    "market_mapping": {
+      "sh": "1",
+      "sz": "0",
+      "bj": "2"
+    },
+    
+    "retry_config": {
+      "max_retries": 3,
+      "retry_delay": 1,
+      "timeout": 5
+    },
+    
+    "cache_config": {
+      "enabled": true,
+      "ttl_seconds": 60,
+      "file": "stock_cache.json"
+    }
+  }
+}

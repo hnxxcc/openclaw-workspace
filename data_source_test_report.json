@@ -1,0 +1,184 @@
+{
+  "timestamp": "2026-03-03 00:58:18",
+  "total_stocks": 7,
+  "total_tests": 14,
+  "success_tests": 14,
+  "accurate_tests": 7,
+  "success_rate": 100.0,
+  "accurate_rate": 50.0,
+  "source_stats": {
+    "tencent": {
+      "total": 7,
+      "success": 7,
+      "accurate": 0
+    },
+    "sina": {
+      "total": 7,
+      "success": 7,
+      "accurate": 7
+    }
+  },
+  "results": [
+    {
+      "code": "300442",
+      "name": "润泽科技",
+      "timestamp": "2026-03-03 00:58:17",
+      "tests": [
+        {
+          "source": "tencent",
+          "type": "realtime",
+          "success": true,
+          "price": 98.7,
+          "error": null
+        },
+        {
+          "source": "sina",
+          "type": "kline",
+          "success": true,
+          "price": 98.7,
+          "error": null,
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "300136",
+      "name": "信维通信",
+      "timestamp": "2026-03-03 00:58:17",
+      "tests": [
+        {
+          "source": "tencent",
+          "type": "realtime",
+          "success": true,
+          "price": 78.43,
+          "error": null
+        },
+        {
+          "source": "sina",
+          "type": "kline",
+          "success": true,
+          "price": 78.43,
+          "error": null,
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "600498",
+      "name": "烽火通信",
+      "timestamp": "2026-03-03 00:58:17",
+      "tests": [
+        {
+          "source": "tencent",
+          "type": "realtime",
+          "success": true,
+          "price": 56.71,
+          "error": null
+        },
+        {
+          "source": "sina",
+          "type": "kline",
+          "success": true,
+          "price": 56.71,
+          "error": null,
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "300383",
+      "name": "光环新网",
+      "timestamp": "2026-03-03 00:58:17",
+      "tests": [
+        {
+          "source": "tencent",
+          "type": "realtime",
+          "success": true,
+          "price": 16.46,
+          "error": null
+        },
+        {
+          "source": "sina",
+          "type": "kline",
+          "success": true,
+          "price": 16.46,
+          "error": null,
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "000988",
+      "name": "华工科技",
+      "timestamp": "2026-03-03 00:58:17",
+      "tests": [
+        {
+          "source": "tencent",
+          "type": "realtime",
+          "success": true,
+          "price": 94.97,
+          "error": null
+        },
+        {
+          "source": "sina",
+          "type": "kline",
+          "success": true,
+          "price": 94.97,
+          "error": null,
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "timestamp": "2026-03-03 00:58:18",
+      "tests": [
+        {
+          "source": "tencent",
+          "type": "realtime",
+          "success": true,
+          "price": 77.02,
+          "error": null
+        },
+        {
+          "source": "sina",
+          "type": "kline",
+          "success": true,
+          "price": 77.02,
+          "error": null,
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "003009",
+      "name": "中天火箭",
+      "timestamp": "2026-03-03 00:58:18",
+      "tests": [
+        {
+          "source": "tencent",
+          "type": "realtime",
+          "success": true,
+          "price": 75.13,
+          "error": null
+        },
+        {
+          "source": "sina",
+          "type": "kline",
+          "success": true,
+          "price": 75.13,
+          "error": null,
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    }
+  ]
+}

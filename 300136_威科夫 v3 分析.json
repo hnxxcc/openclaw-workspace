@@ -1,0 +1,32 @@
+{
+  "stock": {
+    "code": "300136",
+    "name": "信维通信"
+  },
+  "price": {
+    "current": 46.97,
+    "high_20d": 48.33,
+    "low_20d": 40.94
+  },
+  "wyckoff": {
+    "stage": "Consolidation (整理期)",
+    "signals": 3
+  },
+  "volume_price": {
+    "judgment": "震荡",
+    "strength": "弱",
+    "bullish_signals": 0,
+    "bearish_signals": 0
+  },
+  "strategy": {
+    "action": "观望/等待",
+    "position": "20-40%",
+    "stop_loss": 38.9,
+    "target": 50.74
+  },
+  "score": {
+    "total": 6,
+    "rating": "⭐⭐⭐⭐ 推荐"
+  },
+  "timestamp": "2026-03-03 00:26:39"
+}

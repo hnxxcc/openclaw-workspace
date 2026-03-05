@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-03-03 02:01:47",
+  "python_version": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "modules": {
+    "high_speed_data_source": "OK",
+    "technical_indicators": "OK",
+    "signal_detection": "OK",
+    "volume_price_analysis": "OK",
+    "wyckoff_backtester": "OK",
+    "sector_analyzer": "OK",
+    "wyckoff_visualizer": "OK",
+    "realtime_alert_system": "OK"
+  },
+  "dependencies": {
+    "numpy": "OK",
+    "matplotlib": "OK",
+    "json": "OK",
+    "urllib.request": "OK",
+    "datetime": "OK",
+    "time": "OK"
+  },
+  "integration": {
+    "high_speed_data_source.py": "OK (11334 bytes)",
+    "technical_indicators.py": "OK (13082 bytes)",
+    "signal_detection.py": "OK (20969 bytes)",
+    "volume_price_analysis.py": "OK (18187 bytes)",
+    "wyckoff_backtester.py": "OK (11354 bytes)",
+    "sector_analyzer.py": "OK (8739 bytes)",
+    "wyckoff_visualizer.py": "OK (12528 bytes)",
+    "realtime_alert_system.py": "OK (8679 bytes)",
+    "威科夫全功能分析系统模型.md": "OK (10782 bytes)",
+    "data_flow": "OK"
+  },
+  "issues": [],
+  "summary": {
+    "total_checks": 14,
+    "passed": 14,
+    "failed": 0,
+    "success_rate": 100.0,
+    "issues_count": 0
+  }
+}

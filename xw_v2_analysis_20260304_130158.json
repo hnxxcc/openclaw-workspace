@@ -1,0 +1,79 @@
+{
+  "stage": "Distribution (派发期)",
+  "total_signals": 38,
+  "key_signals": [
+    {
+      "type": "LPSY",
+      "name": "Last Point of Supply (最后供应点)",
+      "index": 51,
+      "date": "2026-02-11",
+      "price": 76.2,
+      "sos_index": 45,
+      "reversal": false,
+      "confidence": "中",
+      "post_performance": {
+        "status": "insufficient_data"
+      }
+    },
+    {
+      "type": "LPSY",
+      "name": "Last Point of Supply (最后供应点)",
+      "index": 52,
+      "date": "2026-02-12",
+      "price": 75.15,
+      "sos_index": 45,
+      "reversal": false,
+      "confidence": "中",
+      "post_performance": {
+        "status": "insufficient_data"
+      }
+    },
+    {
+      "type": "LPSY",
+      "name": "Last Point of Supply (最后供应点)",
+      "index": 53,
+      "date": "2026-02-13",
+      "price": 73.2,
+      "sos_index": 45,
+      "reversal": false,
+      "confidence": "中",
+      "post_performance": {
+        "status": "insufficient_data"
+      }
+    },
+    {
+      "type": "LPSY",
+      "name": "Last Point of Supply (最后供应点)",
+      "index": 54,
+      "date": "2026-02-24",
+      "price": 73.08,
+      "sos_index": 45,
+      "reversal": false,
+      "confidence": "中",
+      "post_performance": {
+        "status": "insufficient_data"
+      }
+    },
+    {
+      "type": "LPSY",
+      "name": "Last Point of Supply (最后供应点)",
+      "index": 55,
+      "date": "2026-02-25",
+      "price": 74.63,
+      "sos_index": 45,
+      "reversal": false,
+      "confidence": "中",
+      "post_performance": {
+        "status": "insufficient_data"
+      }
+    }
+  ],
+  "indicators": {
+    "ma5": 74.684,
+    "ma10": 74.985,
+    "ma20": 78.214,
+    "vol_ma20": 112771234.15,
+    "rsi": 24.001983635011186
+  },
+  "timestamp": "2026-03-04 13:01:58"
+}

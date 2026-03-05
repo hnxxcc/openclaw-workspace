@@ -1,0 +1,54 @@
+{
+  "code": "300136",
+  "timestamp": "2026-03-03 00:15:03",
+  "timeframes": {
+    "weekly": {
+      "trend": "强势上涨",
+      "volume_trend": "正常",
+      "stage": "突破期",
+      "current_price": 88.95669184512604,
+      "high_20": 90.67371960321594,
+      "low_20": 71.12890808288824,
+      "change_10d": 11.713989933487778
+    },
+    "daily": {
+      "trend": "强势下跌",
+      "volume_trend": "正常",
+      "stage": "底部期",
+      "current_price": 69.17514831498639,
+      "high_20": 79.67521961263411,
+      "low_20": 68.90747203973899,
+      "change_10d": -5.643777001374868
+    },
+    "60min": {
+      "trend": "震荡下跌",
+      "volume_trend": "正常",
+      "stage": "整理期",
+      "current_price": 76.25581995806682,
+      "high_20": 80.13972456285049,
+      "low_20": 74.5079936811318,
+      "change_10d": -0.19807353073106806
+    }
+  },
+  "resonance": {
+    "resonance": "看跌共振",
+    "strength": "中",
+    "bullish_count": 1,
+    "bearish_count": 2,
+    "neutral_count": 0,
+    "trends": {
+      "weekly": "强势上涨",
+      "daily": "强势下跌",
+      "60min": "震荡下跌"
+    }
+  },
+  "strategy": {
+    "action": "逢高减仓",
+    "position": "30-50%",
+    "stop_loss": "关键支撑位",
+    "target": "N/A",
+    "confidence": "中",
+    "resonance": "看跌共振",
+    "resonance_strength": "中"
+  }
+}

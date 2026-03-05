@@ -1,0 +1,85 @@
+[
+  {
+    "timestamp": "2026-03-03 01:29:26",
+    "type": "wyckoff_signal",
+    "message": "600498 威科夫信号：SOS @ 29.45元",
+    "data": {
+      "code": "600498",
+      "signal": {
+        "type": "SOS",
+        "name": "Sign of Strength (强势信号)",
+        "index": 21,
+        "date": "2025-12-26",
+        "price": 29.45,
+        "change_pct": 6.31768953068592,
+        "volume_ratio": 2.0183441507843916,
+        "confidence": "高"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-03 01:29:26",
+    "type": "wyckoff_signal",
+    "message": "600498 威科夫信号：SOS @ 47.86元",
+    "data": {
+      "code": "600498",
+      "signal": {
+        "type": "SOS",
+        "name": "Sign of Strength (强势信号)",
+        "index": 32,
+        "date": "2026-01-14",
+        "price": 47.86,
+        "change_pct": 4.3156059285091475,
+        "volume_ratio": 2.3785961653917975,
+        "confidence": "高"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-03 01:29:26",
+    "type": "wyckoff_signal",
+    "message": "600498 威科夫信号：SOS @ 46.86元",
+    "data": {
+      "code": "600498",
+      "signal": {
+        "type": "SOS",
+        "name": "Sign of Strength (强势信号)",
+        "index": 57,
+        "date": "2026-02-26",
+        "price": 46.86,
+        "change_pct": 8.749129728475275,
+        "volume_ratio": 1.5485711660962587,
+        "confidence": "高"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-03 01:29:26",
+    "type": "technical",
+    "message": "600498 RSI 超买！RSI=74.92，警惕回调风险",
+    "data": {
+      "code": "600498",
+      "rsi": 74.92090882945068,
+      "signal": "overbought"
+    }
+  },
+  {
+    "timestamp": "2026-03-03 01:29:27",
+    "type": "sector_heat",
+    "message": "光通信 板块热度高！热度评分：83.9分，龙头：烽火通信",
+    "data": {
+      "sector": "光通信",
+      "heat_score": 83.880301,
+      "leader": {
+        "code": "600498",
+        "name": "烽火通信",
+        "price": 56.71,
+        "change_pct": 10.01,
+        "high": 56.71,
+        "low": 54.59,
+        "volume": 354541.0,
+        "market_cap": 721.14
+      }
+    }
+  }
+]

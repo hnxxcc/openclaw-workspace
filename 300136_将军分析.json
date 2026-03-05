@@ -1,0 +1,51 @@
+{
+  "stock": {
+    "code": "300136",
+    "name": "信维通信"
+  },
+  "price": {
+    "current": 74.89,
+    "change_pct": -4.51,
+    "half_year_high": 94.58,
+    "half_year_low": 30.03,
+    "half_year_change": 149.38394938394936
+  },
+  "technical": {
+    "trend": "震荡下跌",
+    "momentum": "偏多",
+    "score": 55,
+    "recommendation": "持有"
+  },
+  "wyckoff": {
+    "stage": "Markup (拉升期)",
+    "signals": 11
+  },
+  "volume_price": {
+    "judgment": "看跌",
+    "strength": "中",
+    "bullish_signals": 0,
+    "bearish_signals": 3
+  },
+  "sector": {
+    "name": "天线射频",
+    "heat": 57.347587,
+    "leader": "硕贝德"
+  },
+  "key_levels": {
+    "r1": 91.9,
+    "r2": 96.495,
+    "s1": 71.58,
+    "s2": 68.00099999999999
+  },
+  "strategy": {
+    "action": "观望",
+    "position": "30-50%",
+    "stop": 68.00099999999999,
+    "target": 101.09000000000002
+  },
+  "score": {
+    "total": 55,
+    "rating": "中性"
+  },
+  "timestamp": "2026-03-03 09:36:46"
+}

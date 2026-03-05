@@ -1,0 +1,134 @@
+{
+  "timestamp": "2026-03-03 10:22:37",
+  "stocks": [
+    {
+      "name": "烽火通信",
+      "code": "600498",
+      "price": 57.46,
+      "change": 1.32,
+      "stage": "Consolidation (整理期)",
+      "tech": 35,
+      "vp": "看涨",
+      "score": 45,
+      "action": "卖出/观望",
+      "position": "0-20%",
+      "risk": "高",
+      "r1": 56.71,
+      "s1": 37.59,
+      "signals": [
+        {
+          "type": "UT",
+          "name": "Upthrust (上冲回落)",
+          "index": 22,
+          "date": "2025-12-29",
+          "price": 30.47,
+          "high": 31.74,
+          "confidence": "中"
+        },
+        {
+          "type": "UT",
+          "name": "Upthrust (上冲回落)",
+          "index": 29,
+          "date": "2026-01-09",
+          "price": 38.93,
+          "high": 40.45,
+          "confidence": "中"
+        },
+        {
+          "type": "SOS",
+          "name": "Sign of Strength (强势信号)",
+          "index": 32,
+          "date": "2026-01-14",
+          "price": 47.86,
+          "change_pct": 4.3156059285091475,
+          "volume_ratio": 2.3785961653917975,
+          "confidence": "高"
+        },
+        {
+          "type": "UT",
+          "name": "Upthrust (上冲回落)",
+          "index": 55,
+          "date": "2026-02-24",
+          "price": 44.04,
+          "high": 45.52,
+          "confidence": "中"
+        },
+        {
+          "type": "SOS",
+          "name": "Sign of Strength (强势信号)",
+          "index": 57,
+          "date": "2026-02-26",
+          "price": 46.86,
+          "change_pct": 8.749129728475275,
+          "volume_ratio": 1.5485711660962587,
+          "confidence": "高"
+        }
+      ],
+      "signal_count": 9
+    },
+    {
+      "name": "信维通信",
+      "code": "300136",
+      "price": 71.39,
+      "change": -8.98,
+      "stage": "Markup (拉升期)",
+      "tech": 55,
+      "vp": "看跌",
+      "score": 55,
+      "action": "观望",
+      "position": "30-50%",
+      "risk": "中",
+      "r1": 91.9,
+      "s1": 71.58,
+      "signals": [
+        {
+          "type": "SOS",
+          "name": "Sign of Strength (强势信号)",
+          "index": 30,
+          "date": "2026-01-12",
+          "price": 83.11,
+          "change_pct": 5.751367858506166,
+          "volume_ratio": 1.5472207166937582,
+          "confidence": "高"
+        },
+        {
+          "type": "LPS",
+          "name": "Last Point of Support (最后支撑)",
+          "index": 42,
+          "date": "2026-01-28",
+          "price": 82.15,
+          "sos_index": 30,
+          "confidence": "中"
+        },
+        {
+          "type": "LPS",
+          "name": "Last Point of Support (最后支撑)",
+          "index": 43,
+          "date": "2026-01-29",
+          "price": 81.08,
+          "sos_index": 30,
+          "confidence": "中"
+        },
+        {
+          "type": "LPS",
+          "name": "Last Point of Support (最后支撑)",
+          "index": 44,
+          "date": "2026-01-30",
+          "price": 80.03,
+          "sos_index": 30,
+          "confidence": "中"
+        },
+        {
+          "type": "LPS",
+          "name": "Last Point of Support (最后支撑)",
+          "index": 45,
+          "date": "2026-02-02",
+          "price": 79.09,
+          "sos_index": 30,
+          "confidence": "中"
+        }
+      ],
+      "signal_count": 11
+    }
+  ]
+}

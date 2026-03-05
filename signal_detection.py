@@ -1,0 +1,251 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+威科夫信号识别算法 v2 - 优化版
+改进：
+1. 添加 LPSY（派发期最后供应点）检测
+2. 分析 SOS/LPS 后的实际走势
+3. 更智能的阶段判断（结合价格位置、量价关系）
+4. 区分拉升期 LPS 和派发期 LPSY
+"""
+
+import sys
+import io
+from datetime import datetime
+from typing import List, Dict, Optional
+
+if sys.platform == 'win32':
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+
+
+class SignalDetector:
+    """威科夫信号检测器 v2"""
+    
+    def __init__(self, kline_data: List[Dict]):
+        self.kline_data = kline_data
+        self.signals = []
+        
+    def calculate_indicators(self) -> Dict:
+        if len(self.kline_data) < 20:
+            return {}
+        ma5 = self._calculate_ma(5)
+        ma10 = self._calculate_ma(10)
+        ma20 = self._calculate_ma(20)
+        vol_ma20 = self._calculate_volume_ma(20)
+        rsi = self._calculate_rsi(14)
+        return {
+            'ma5': ma5[-1] if ma5 else 0,
+            'ma10': ma10[-1] if ma10 else 0,
+            'ma20': ma20[-1] if ma20 else 0,
+            'vol_ma20': vol_ma20,
+            'rsi': rsi
+        }
+    
+    def _calculate_ma(self, days: int) -> List[float]:
+        if len(self.kline_data) < days:
+            return []
+        ma = []
+        for i in range(days - 1, len(self.kline_data)):
+            avg = sum(k['close'] for k in self.kline_data[i-days+1:i+1]) / days
+            ma.append(avg)
+        return ma
+    
+    def _calculate_volume_ma(self, days: int) -> float:
+        if len(self.kline_data) < days:
+            return 0
+        return sum(k['volume'] for k in self.kline_data[-days:]) / days
+    
+    def _calculate_rsi(self, period: int = 14) -> float:
+        if len(self.kline_data) < period + 1:
+            return 50
+        gains, losses = [], []
+        for i in range(1, period + 1):
+            change = self.kline_data[-i]['close'] - self.kline_data[-i-1]['close']
+            if change > 0:
+                gains.append(change)
+                losses.append(0)
+            else:
+                gains.append(0)
+                losses.append(abs(change))
+        avg_gain = sum(gains) / period
+        avg_loss = sum(losses) / period
+        if avg_loss == 0:
+            return 100
+        rs = avg_gain / avg_loss
+        return 100 - (100 / (1 + rs))
+    
+    def detect_sos(self, index: int) -> Optional[Dict]:
+        if index < 5:
+            return None
+        kline = self.kline_data[index]
+        if kline['change_pct'] > 5:
+            vol_ma20 = self._calculate_volume_ma(20)
+            if kline['volume'] > vol_ma20 * 1.5:
+                return {
+                    'type': 'SOS',
+                    'name': 'Sign of Strength (强势信号)',
+                    'index': index,
+                    'date': kline['date'],
+                    'price': kline['close'],
+                    'change_pct': kline['change_pct'],
+                    'volume_ratio': kline['volume'] / vol_ma20 if vol_ma20 > 0 else 0,
+                    'confidence': '高'
+                }
+        return None
+    
+    def detect_lps(self, index: int) -> Optional[Dict]:
+        if index < 10:
+            return None
+        sos_index = None
+        for i in range(index-1, max(0, index-30), -1):
+            if i < len(self.kline_data):
+                sos = self.detect_sos(i)
+                if sos and sos['change_pct'] > 5:
+                    sos_index = i
+                    break
+        if sos_index is None:
+            return None
+        kline = self.kline_data[index]
+        sos_price = self.kline_data[sos_index]['close']
+        if kline['close'] < sos_price and kline['close'] > (self.kline_data[sos_index-5]['close'] if sos_index >= 5 else sos_price * 0.9):
+            vol_ma20 = self._calculate_volume_ma(20)
+            if kline['volume'] < vol_ma20 * 1.2:
+                return {
+                    'type': 'LPS',
+                    'name': 'Last Point of Support (最后支撑)',
+                    'index': index,
+                    'date': kline['date'],
+                    'price': kline['close'],
+                    'sos_index': sos_index,
+                    'confidence': '中'
+                }
+        return None
+    
+    def detect_lpsy(self, index: int) -> Optional[Dict]:
+        if index < 15:
+            return None
+        kline = self.kline_data[index]
+        sos_index = None
+        for i in range(index-1, max(0, index-20), -1):
+            if i < len(self.kline_data) and self.kline_data[i]['change_pct'] > 7:
+                sos_index = i
+                break
+        if sos_index is None:
+            return None
+        if index - sos_index <= 3:
+            prev_kline = self.kline_data[index-1] if index > 0 else kline
+            if prev_kline['change_pct'] < -7:
+                return {
+                    'type': 'LPSY',
+                    'name': 'Last Point of Supply (最后供应点)',
+                    'index': index,
+                    'date': kline['date'],
+                    'price': kline['close'],
+                    'sos_index': sos_index,
+                    'reversal': True,
+                    'confidence': '高'
+                }
+        if index - sos_index <= 10:
+            high_after_sos = max(self.kline_data[i]['high'] for i in range(sos_index, min(index, len(self.kline_data))))
+            if kline['close'] < high_after_sos * 0.95:
+                return {
+                    'type': 'LPSY',
+                    'name': 'Last Point of Supply (最后供应点)',
+                    'index': index,
+                    'date': kline['date'],
+                    'price': kline['close'],
+                    'sos_index': sos_index,
+                    'reversal': False,
+                    'confidence': '中'
+                }
+        return None
+    
+    def detect_ut(self, index: int) -> Optional[Dict]:
+        if index < 20:
+            return None
+        kline = self.kline_data[index]
+        recent_high = max(k['high'] for k in self.kline_data[index-20:index])
+        if kline['high'] > recent_high and kline['close'] < kline['high'] * 0.98:
+            body = abs(kline['close'] - kline['open'])
+            upper_shadow = kline['high'] - max(kline['close'], kline['open'])
+            if upper_shadow > body * 2:
+                return {
+                    'type': 'UT',
+                    'name': 'Upthrust (上冲回落)',
+                    'index': index,
+                    'date': kline['date'],
+                    'price': kline['close'],
+                    'high': kline['high'],
+                    'confidence': '中'
+                }
+        return None
+    
+    def scan_all_signals(self) -> List[Dict]:
+        self.signals = []
+        for i in range(len(self.kline_data)):
+            for detector in [self.detect_sos, self.detect_lps, self.detect_lpsy, self.detect_ut]:
+                sig = detector(i)
+                if sig:
+                    self.signals.append(sig)
+        self.signals.sort(key=lambda x: x['index'])
+        return self.signals
+    
+    def analyze_post_signal_performance(self, signal_index: int, lookforward: int = 10) -> Dict:
+        if signal_index + lookforward >= len(self.kline_data):
+            return {'status': 'insufficient_data'}
+        signal_price = self.kline_data[signal_index]['close']
+        future_prices = [self.kline_data[i]['close'] for i in range(signal_index+1, min(signal_index+lookforward+1, len(self.kline_data)))]
+        if not future_prices:
+            return {'status': 'no_data'}
+        max_price, min_price, final_price = max(future_prices), min(future_prices), future_prices[-1]
+        return {
+            'status': 'ok',
+            'max_gain': ((max_price - signal_price) / signal_price) * 100,
+            'max_loss': ((min_price - signal_price) / signal_price) * 100,
+            'final_change': ((final_price - signal_price) / signal_price) * 100,
+            'trend': 'up' if final_price > signal_price * 1.05 else 'down' if final_price < signal_price * 0.95 else 'flat'
+        }
+    
+    def determine_stage(self) -> str:
+        if not self.signals:
+            return 'Unknown (未知)'
+        lpsy_signals = [s for s in self.signals if s['type'] == 'LPSY']
+        if lpsy_signals:
+            for lpsy in lpsy_signals[-2:]:
+                perf = self.analyze_post_signal_performance(lpsy['index'], 10)
+                if perf.get('status') == 'ok' and perf['final_change'] < -10:
+                    return 'Distribution → Markdown (派发完成，进入下跌期)'
+            return 'Distribution (派发期)'
+        ut_signals = [s for s in self.signals if s['type'] == 'UT']
+        if len(ut_signals) >= 2:
+            return 'Distribution (派发期)'
+        sos_signals = [s for s in self.signals if s['type'] == 'SOS']
+        if sos_signals:
+            recent_sos = sos_signals[-1]
+            perf = self.analyze_post_signal_performance(recent_sos['index'], 10)
+            if perf.get('status') == 'ok':
+                if perf['final_change'] > 10:
+                    return 'Markup (拉升期)'
+                elif perf['final_change'] < -10:
+                    return 'Distribution → Markdown (派发完成，进入下跌期)'
+        lps_signals = [s for s in self.signals if s['type'] == 'LPS']
+        if lps_signals and sos_signals:
+            return 'Markup (拉升期)'
+        return 'Consolidation (整理期)'
+    
+    def generate_report(self) -> Dict:
+        if not self.signals:
+            self.scan_all_signals()
+        stage = self.determine_stage()
+        indicators = self.calculate_indicators()
+        key_signals = []
+        for sig in self.signals[-5:]:
+            perf = self.analyze_post_signal_performance(sig['index'], 10)
+            key_signals.append({**sig, 'post_performance': perf})
+        return {
+            'stage': stage,
+            'total_signals': len(self.signals),
+            'key_signals': key_signals,
+            'indicators': indicators,
+            'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+        }

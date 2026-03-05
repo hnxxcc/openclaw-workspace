@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-03-05T13:01:35.753658",
+  "stocks": [
+    {
+      "name": "信维通信",
+      "price": 69.5,
+      "change": 69.0,
+      "change_pct": 70.57,
+      "high": 70.99,
+      "low": 68.5,
+      "open": 364699.0,
+      "prev_close": 253833.0,
+      "volume": 361.0,
+      "amount": 87600.0,
+      "code": "300136"
+    },
+    {
+      "name": "烽火通信",
+      "price": 57.56,
+      "change": 58.44,
+      "change_pct": 59.0,
+      "high": 59.61,
+      "low": 55.0,
+      "open": 974242.0,
+      "prev_close": 556090.0,
+      "volume": 789.0,
+      "amount": 51700.0,
+      "code": "600498"
+    },
+    {
+      "name": "华工科技",
+      "price": 109.19,
+      "change": 101.55,
+      "change_pct": 105.0,
+      "high": 111.71,
+      "low": 99.55,
+      "open": 1261309.0,
+      "prev_close": 1339069.0,
+      "volume": 1197.0,
+      "amount": 100700.0,
+      "code": "000988"
+    },
+    {
+      "name": "中国中免",
+      "price": 77.02,
+      "change": 76.76,
+      "change_pct": 77.5,
+      "high": 77.7,
+      "low": 76.9,
+      "open": 146224.0,
+      "prev_close": 112929.0,
+      "volume": 104.0,
+      "amount": 28900.0,
+      "code": "601888"
+    }
+  ]
+}

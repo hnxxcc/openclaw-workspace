@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-04 13:27:39",
+  "stocks": [
+    {
+      "name": "烽火通信",
+      "code": "600498",
+      "price": 57.25,
+      "change": 2.0,
+      "stage": "Unknown (未知)",
+      "tech": 50,
+      "vp": "看涨",
+      "score": 60,
+      "action": "观望",
+      "position": "30-50%",
+      "r1": 60.21,
+      "s1": 40.88,
+      "signals": 0
+    },
+    {
+      "name": "信维通信",
+      "code": "300136",
+      "price": 68.79,
+      "change": 0.42,
+      "stage": "Distribution (派发期)",
+      "tech": 50,
+      "vp": "震荡",
+      "score": 50,
+      "action": "观望",
+      "position": "30-50%",
+      "r1": 81.8,
+      "s1": 68.1,
+      "signals": 2
+    }
+  ]
+}

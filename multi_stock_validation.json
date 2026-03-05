@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-03-03 00:53:05",
+  "total_stocks": 3,
+  "results": [
+    {
+      "code": "300442",
+      "name": "润泽科技",
+      "timestamp": "2026-03-03 00:53:04",
+      "tests": [
+        {
+          "source": "tencent",
+          "success": true,
+          "price": 98.7,
+          "type": "realtime"
+        },
+        {
+          "source": "sina",
+          "success": true,
+          "price": 98.7,
+          "type": "kline",
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "300136",
+      "name": "信维通信",
+      "timestamp": "2026-03-03 00:53:05",
+      "tests": [
+        {
+          "source": "tencent",
+          "success": true,
+          "price": 78.43,
+          "type": "realtime"
+        },
+        {
+          "source": "sina",
+          "success": true,
+          "price": 78.43,
+          "type": "kline",
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    },
+    {
+      "code": "600498",
+      "name": "烽火通信",
+      "timestamp": "2026-03-03 00:53:05",
+      "tests": [
+        {
+          "source": "tencent",
+          "success": true,
+          "price": 56.71,
+          "type": "realtime"
+        },
+        {
+          "source": "sina",
+          "success": true,
+          "price": 56.71,
+          "type": "kline",
+          "deviation": 0.0,
+          "accurate": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_tests": 6,
+    "success_tests": 6,
+    "accurate_tests": 3,
+    "source_stats": {
+      "tencent": {
+        "total": 3,
+        "success": 3,
+        "accurate": 0
+      },
+      "sina": {
+        "total": 3,
+        "success": 3,
+        "accurate": 3
+      }
+    }
+  }
+}
